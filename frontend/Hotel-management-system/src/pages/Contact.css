@@ -1,0 +1,333 @@
+.contact-page {
+  min-height: 80vh;
+  background: #f8fafc;
+  padding: 4rem 0 5rem;
+}
+
+.contact-header {
+  max-width: 1200px;
+  margin: 0 auto 3.5rem;
+  padding: 4.5rem 3rem;
+  border-radius: 20px;
+  color: #ffffff;
+  text-align: left;
+  background-image: linear-gradient(
+      120deg,
+      rgba(15, 23, 42, 0.72),
+      rgba(15, 23, 42, 0.35)
+    ),
+    url('/ExteriorH.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 24px 50px rgba(15, 23, 42, 0.25);
+}
+
+.contact-header h1 {
+  font-size: 3rem;
+  margin: 0 0 1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.contact-header p {
+  font-size: 1.1rem;
+  color: rgba(248, 250, 252, 0.92);
+  margin: 0;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+.contact-info-section h2,
+.map-section h2,
+.quick-contact-section h2 {
+  font-size: 1.6rem;
+  color: #0f172a;
+  margin: 0 0 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.contact-info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.info-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  text-align: left;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  animation: contactFade 0.6s ease both;
+}
+
+.info-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14);
+}
+
+.info-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 23, 42, 0.08);
+  color: #0f172a;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.info-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.info-card h3 {
+  margin: 0 0 0.5rem;
+  color: #0f172a;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.info-card p,
+.info-card a {
+  margin: 0.4rem 0;
+  color: #64748b;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+.info-card .code {
+  background-color: rgba(15, 23, 42, 0.06);
+  padding: 0.4rem 0.75rem;
+  border-radius: 8px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  color: #1d4ed8;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+.phone-link {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ef4444;
+  transition: color 0.2s ease;
+}
+
+.phone-link:hover {
+  color: #dc2626;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  font-style: italic;
+  margin-top: 0.25rem;
+}
+
+.contact-lower-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.map-section,
+.quick-contact-section {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.1);
+  padding: 2rem;
+  animation: contactFade 0.6s ease both;
+}
+
+.map-container {
+  background-color: #f8fafc;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.map-container iframe {
+  display: block;
+  border-radius: 12px;
+}
+
+.map-note {
+  color: #64748b;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 1rem 0 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.quick-contact-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.quick-contact-form .form-group {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.quick-contact-form .form-group:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.quick-contact-form label {
+  color: #0f172a;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.quick-contact-form input,
+.quick-contact-form textarea {
+  width: 100%;
+  padding: 0.85rem 0.9rem;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  background: #ffffff;
+}
+
+.quick-contact-form input:focus,
+.quick-contact-form textarea:focus {
+  outline: none;
+  border-color: rgba(59, 130, 246, 0.6);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.quick-contact-form textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.submit-btn {
+  grid-column: 1 / -1;
+  justify-self: start;
+  background: linear-gradient(135deg, #0f172a, #1f2937);
+  color: #ffffff;
+  border: none;
+  padding: 0.85rem 2.2rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.2);
+}
+
+.submit-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 36px rgba(15, 23, 42, 0.25);
+}
+
+@keyframes contactFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1024px) {
+  .contact-header {
+    padding: 4rem 2.5rem;
+  }
+
+  .contact-lower-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-page {
+    padding: 2.5rem 0 3.5rem;
+  }
+
+  .contact-header {
+    margin-bottom: 2.5rem;
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+
+  .contact-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .contact-container {
+    padding: 0 1.5rem;
+  }
+
+  .contact-info-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-contact-form {
+    grid-template-columns: 1fr;
+  }
+
+  .submit-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-header {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .contact-header h1 {
+    font-size: 1.9rem;
+  }
+
+  .contact-container {
+    padding: 0 1rem;
+  }
+
+  .map-container iframe {
+    height: 260px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .info-card,
+  .map-section,
+  .quick-contact-section {
+    animation: none;
+  }
+
+  .info-card:hover,
+  .submit-btn:hover {
+    transform: none;
+  }
+}
